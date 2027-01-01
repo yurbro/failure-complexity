@@ -26,6 +26,12 @@ Python 3.10 or later with NumPy is needed. The computation uses 80-bit numbers (
 
 All random numbers have fixed seeds. Tested with Python 3.13 and NumPy 2.6.0 on Linux.
 
+## Citation
+
+Y. Zhang, P. Wu, Code for "Failure complexity of linear optimization over unknown convex sets", version 1.0.0, Zenodo, 2027. https://doi.org/10.5281/zenodo.25867747
+
+The repository is https://github.com/yurbro/failure-complexity.
+
 ## License
 
 MIT, see `LICENSE`.
