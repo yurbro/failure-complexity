@@ -1,0 +1,20 @@
+% Shows the pictures written by make_figs.py. Run in this folder: pdflatex preview.tex
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=12mm]{geometry}
+\usepackage{amsmath,amssymb,tikz}
+\definecolor{cA}{HTML}{08519C}
+\definecolor{cB}{HTML}{D62728}
+\newcommand{\sub}[1]{\mbox{\scriptsize$#1$}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Kin}{U}
+\newcommand{\Kout}{W}
+\newcommand{\kP}{k_{\mathrm P}}
+\newcommand{\kI}{k_{\mathrm I}}
+\newcommand{\kD}{k_{\mathrm D}}
+\pagestyle{empty}
+\begin{document}
+\centering
+\input{profile}\par\vspace{15mm}
+\input{plane}\par\vspace{15mm}
+\input{pid}\par
+\end{document}

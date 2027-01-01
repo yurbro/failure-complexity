@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: 'Code for "Failure complexity of linear optimization over unknown convex sets"'
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Zhang
+    given-names: Yu
+    orcid: "https://orcid.org/0000-0002-8389-6716"
+    affiliation: "University of Surrey"
+  - family-names: Wu
+    given-names: Pengcheng
+    orcid: "https://orcid.org/0009-0002-8368-5094"
+    affiliation: "University of Surrey"
+keywords:
+  - convex optimization
+  - membership oracle
+  - failed trials
+  - safe learning
+  - PID tuning

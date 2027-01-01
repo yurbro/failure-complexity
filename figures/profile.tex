@@ -1,0 +1,42 @@
+% Fig. 1, construction of a profile. Units: mm
+\begin{tikzpicture}[font=\footnotesize,line join=round,x=1mm,y=1mm]
+\fill[black!13] (3.000,0.000)--(24.000,14.083)--(45.000,0.000)--cycle;
+\draw[black!55,thin] (3.000,0.000)--(45.000,0.000)--(24.000,34.000)--cycle;
+\draw[cA,thick] (3.000,0.000)--(45.000,0.000)--(15.302,19.917)--cycle;
+\draw[cA,thick,densely dashed] (3.000,0.000)--(32.698,19.917)--(45.000,0.000);
+\draw[black!55,very thin] (24.00,14.08)--(48,14.08) node[right,black,inner sep=1.5pt]{$p$};
+\draw[black!55,very thin] (32.70,19.92)--(48,19.92) node[right,black,inner sep=1.5pt]{$t$};
+\draw[black!55,very thin] (24.00,34.00)--(48,34.00) node[right,black,inner sep=1.5pt]{$1$};
+\node[cA,left,inner sep=1pt] at (14.10,21.42) {$T^{\sub{-}}$};
+\node[cA,right,inner sep=1pt] at (34.10,21.62) {$T^{\sub{+}}$};
+\node[left] at (22.11,30.94) {$T$};
+\node at (24.00,5.44) {$S_{\sub{0}}$};
+\node[below] at (3,0) {$0$}; \node[below] at (45,0) {$1$}; \node[below] at (24,0) {$y$};
+\node at (24,-8.5) {(a)};
+\fill[black!13] (65.767,0.000)--(67.117,3.897)--(81.859,16.365)--(102.709,3.897)--(105.967,0.000)--cycle;
+\draw[black!75,thin] (65.767,0.000)--(67.117,3.897); \draw[black!75,thin] (102.709,3.897)--(105.967,0.000);
+\draw[black!55,thin] (67.117,3.897)--(77.541,33.998)--(102.709,3.897);
+\draw[black!55,very thin] (67.117,3.897)--(102.709,3.897);
+\draw[cA,thick] (67.117,3.897)--(73.223,21.530)--(102.709,3.897);
+\draw[cA,thick,densely dashed] (67.117,3.897)--(87.966,21.530)--(102.709,3.897);
+\draw[black!55,very thin] (102.71,3.90)--(110,3.90) node[right,black,inner sep=1.5pt]{$h_{\sub{1}}$};
+\draw[black!55,very thin] (81.86,16.37)--(110,16.37) node[right,black,inner sep=1.5pt]{$h_{\sub{2}}$};
+\node[cA,left,inner sep=1pt] at (72.02,22.73) {$A_{\sub{1}}^{\sub{-}}$};
+\node[cA,right,inner sep=1pt] at (89.27,23.13) {$A_{\sub{1}}^{\sub{+}}$};
+\node[right] at (78.86,32.49) {$A_{\sub{1}}$};
+\node at (83.87,5.79) {$S_{\sub{1}}$};
+\fill (91.16,7.02) circle (.65);
+\draw[thick] (73.70,14.57)--+(1.7,1.7) (73.70,16.27)--+(1.7,-1.7);
+\node at (86,-8.5) {(b)};
+\fill[black!13] (126.000,0.000)--(135.527,14.083)--(141.108,16.500)--(149.000,14.083)--(172.000,0.000)--cycle;
+\draw[black!45,thin] (126.000,0.000)--(149.000,34.000)--(172.000,0.000)--cycle;
+\draw[cA,thin] (126.000,0.000)--(135.527,14.083)--(139.473,19.917)--(149.000,14.083)--(172.000,0.000)--cycle;
+\draw[black,thick] (126.000,0.000)--(135.527,14.083)--(141.108,16.500)--(142.065,16.914)--(142.568,16.985)--(142.654,16.997)--(142.698,17.000)--(142.706,17.000)--(142.709,17.000)--(142.714,17.000)--(142.727,17.000)--(142.753,16.997)--(142.906,16.985)--(143.221,16.914)--(145.054,16.500)--(149.000,14.083)--(172.000,0.000)--cycle;
+\draw[black!55,very thin] (142.56,17.00)--(174.00,17.00) node[right,black,inner sep=1.5pt]{$1/2$};
+\node[right] at (153.60,28.56) {$P_{\sub{0}}$};
+\draw[black!55,very thin] (139.11,19.11)--(135.20,23.80) node[left,cA,inner sep=1pt]{$P_{\sub{1}}$};
+\node at (146.70,6.80) {$S_{\sub{1}}$};
+\draw[black!55,very thin] (130.60,5.78)--(127.38,10.20) node[left,black,inner sep=1pt]{$F_\sigma$};
+\node[below] at (126,0) {$0$}; \node[below] at (172,0) {$1$}; \node[below] at (149,0) {$y$};
+\node at (149,-8.5) {(c)};
+\end{tikzpicture}
